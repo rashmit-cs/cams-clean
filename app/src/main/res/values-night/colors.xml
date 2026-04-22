@@ -1,0 +1,11 @@
+<resources>
+    <color name="bg_main">#121212</color>
+    <color name="bg_secondary">#1E1E1E</color>
+
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#BBBBBB</color>
+    <color name="btn_secondary">#2C2C2C</color>
+    <color name="primary">#90CAF9</color>
+    <color name="danger_bg">#3A1F1F</color>
+    <color name="danger_text">#FF8A80</color>
+</resources>

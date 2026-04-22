@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "869387837944",
+    "project_id": "cams-clean",
+    "storage_bucket": "cams-clean.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:869387837944:android:7943ddd5eaddbe97dc360d",
+        "android_client_info": {
+          "package_name": "com.example.cams_clean"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKpdpD8QAzNdMTjpCoaYe_Gsc_KCju-oE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_main">#FFFFFF</color>
+    <color name="bg_secondary">#F5F7FA</color>
+
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#666666</color>
+    <color name="btn_secondary">#E0E0E0</color>
+    <color name="primary">#1B365D</color>
+    <color name="danger_bg">#FBEAEA</color>
+    <color name="danger_text">#D32F2F</color>
+</resources>
